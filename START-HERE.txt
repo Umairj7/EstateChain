@@ -1,0 +1,9 @@
+EstateChain V2.2.1
+Extract ZIP to a new folder. Open PowerShell in the folder containing package.json.
+Copy-Item .env.example .env
+npm ci
+Optional: powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\Install-Property-Images.ps1
+npm run build
+npm run dev
+Use URL printed by Vite. Do not redeploy the existing contract.
+Judge Mode must show MATCH for original and MISMATCH for altered.

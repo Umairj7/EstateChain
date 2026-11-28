@@ -1,0 +1,6 @@
+Optional illustrative imagery, not photographs of the fictional EstateChain listings.
+Villa: Salman Saqib / SD Studio (photorealistic architectural rendering), https://unsplash.com/photos/a-modern-house-with-a-pool-and-lounge-chairs-WaC-JFfF21M
+Apartment: David Kristianto, https://unsplash.com/photos/modern-lounge-area-with-city-view-through-large-windows-7-RQG77comI
+Office: Praveen Puglia, https://unsplash.com/photos/modern-office-building-with-glass-windows-FuV1hSe2FQs
+Sources listed as free under Unsplash License. https://unsplash.com/license
+Images are not bundled; optional scripts/Install-Property-Images.ps1 fetches them if reachable. Alternatively place your own licensed JPGs named villa.jpg, tower.jpg and office.jpg here. SVG illustrations remain as local fallbacks.

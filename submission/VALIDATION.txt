@@ -1,0 +1,20 @@
+EstateChain V2.2 submission package — validation record
+TypeScript: PASS (tsc --noEmit, using dependencies from the previous upload).
+Production Vite build: not verified; Linux Rolldown binding missing in available dependencies.
+PDF/PPTX: exported and rendered for visual inspection; eight slides.
+Source layout: corrected duplicate nested project; one root.
+Original contract and PDF comparison against uploaded V2:
+contracts/EstateChain.sol: BYTE-FOR-BYTE MATCH | SHA-256 1a295470f37a6ea66425371597ee66968a45794a776756fe267a9531fecae171
+public/samples/EC-V2-MERIDIAN-modified.pdf: BYTE-FOR-BYTE MATCH | SHA-256 6539720b585c044e6b0b099643fba1e353c5bbd68383c911c04bbc45a6de5468
+public/samples/EC-V2-MERIDIAN-original.pdf: BYTE-FOR-BYTE MATCH | SHA-256 7f7fa06d5de785afaf91a7ab6840629234aee2802b7bef736c8f9fbf51b47790
+public/samples/EC-V2-ONYX-modified.pdf: BYTE-FOR-BYTE MATCH | SHA-256 b75d4e1055a2f15eceac1d23df92294881e12bf9688a21e9651d49389a97960f
+public/samples/EC-V2-ONYX-original.pdf: BYTE-FOR-BYTE MATCH | SHA-256 0ac2b52b103dbe87d486d84448ba16a8aa659d0488709e4a37e93e1c17900fe2
+public/samples/EC-V2-SKY68-modified.pdf: BYTE-FOR-BYTE MATCH | SHA-256 328d9e12724f039df32cca32ab6ea5f510b71749b7ae18d3b630038b1501af8b
+public/samples/EC-V2-SKY68-original.pdf: BYTE-FOR-BYTE MATCH | SHA-256 4ed618dd292cc6674847c159dfff67fcf07df77eaaa4a9c04b29069acc24f6a4
+
+Live RPC, wallet writes, mobile browser, GitHub and Vercel deployment: pending.
+Photorealistic imagery: not included; original architectural SVG assets retained.
+Final V2.2 screenshots, verified public URLs and official hackathon requirements: pending.
+No real AI, payments, ownership transfer, government verification or bookings.
+
+V2.2.1 update: User confirmed repaired V2.2 build and Judge Mode match/mismatch. New Onyx ID EC-V22-ONYX-003. Contract, chain.ts and all eight PDFs byte-identical to repaired ZIP. V2.2.1 TypeScript check passed; local Vite build blocked by missing Linux Rolldown native binding. Photography download blocked; optional Windows installer supplied. Browser, public deployment and mobile regression tests pending. Pitch deck remains earlier draft evidence.
